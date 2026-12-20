@@ -1,0 +1,8 @@
+house,days,flexible_appliances,peak_kwh_day_before,peak_kwh_day_after,peak_energy_cut_pct,max_kw_before,max_kw_after,cost_cut_pct
+House9,300,water pump,1.749,1.622,7.253,1.509,1.489,0.193
+House21,282,water pump,2.46,2.42,1.634,1.652,1.649,0.046
+House29,317,laundry,3.518,3.506,0.342,3.297,3.293,0.01
+House32,286,water pump,3.497,3.325,4.904,1.872,1.827,0.154
+House35,351,water pump,3.888,3.446,11.367,2.065,1.997,0.432
+House36,307,water pump,3.147,2.942,6.497,1.88,1.839,0.246
+House37,304,water pump,2.733,2.639,3.42,1.583,1.539,0.109

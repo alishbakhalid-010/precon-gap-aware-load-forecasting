@@ -1,0 +1,7 @@
+Houses used: 25
+Error in reported skill (pp), mean ± sd across houses and repeats
+Gap share | as recorded     | drop and join   | gap-aware
+       2% |  -1.56 ±  3.87 |  -1.22 ±  1.80 |  -0.14 ±  3.55
+       5% |  -3.21 ±  7.68 |  -2.97 ±  4.35 |  -0.99 ±  4.53
+      10% |  -5.83 ±  8.58 |  -4.86 ±  5.85 |  +0.22 ±  9.51
+      20% | -10.47 ± 11.80 |  -6.59 ±  8.87 |  -4.18 ± 19.08

@@ -1,0 +1,8 @@
+Houses analysed: 42
+Share of data in outages or missing: median 1.9%, range 0.6% to 30.5%
+Mean 1-hour-ahead skill of the linear model vs persistence:
+  as recorded   :   5.4%  (seasonal naive  -22.2%)
+  drop and join :   4.5%  (seasonal naive  -22.7%)
+  gap-aware     :   6.9%  (seasonal naive  -20.3%)
+as recorded minus gap-aware: mean -1.5 pp, median -1.3 pp, range -11.7 to +4.5 pp, |diff| > 2 pp in 15 of 42 houses, correlation of |diff| with outage share 0.14
+drop and join minus gap-aware: mean -2.5 pp, median -1.9 pp, range -17.8 to +2.2 pp, |diff| > 2 pp in 22 of 42 houses, correlation of |diff| with outage share -0.08

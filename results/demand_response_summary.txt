@@ -1,0 +1,5 @@
+Houses with flexible appliance data: 7
+Median peak-hour energy cut per house: 4.9%
+Median cost cut per house (placeholder tariff): 0.2%
+Combined houses, average peak-hour demand: 5.25 -> 4.98 kW (5.2% lower)
+Combined houses, highest average slot: 6.44 -> 6.41 kW
